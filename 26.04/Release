@@ -1,0 +1,30 @@
+Architectures: all amd64
+Codename: 26.04
+Components: main
+Date: Sat, 05 Dec 2026 22:33:16 +0000
+Label: Softvisio repository
+Suite: 26.04
+MD5Sum:
+ c3609a6cbded8e5ce52a98afae1df9f2             2339 Release
+ cf38afc144fe73957a3a952b9c6ff20b             9696 main/binary-all/Packages
+ c5bdbd8e497ce3538b3538603d482ea5             3404 main/binary-all/Packages.gz
+ 439fa3f00b7162e6135b2a5d606dd67f             2498 main/binary-amd64/Packages
+ 157564121ddd4b77259a7ef773bc9731             1092 main/binary-amd64/Packages.gz
+SHA1:
+ f88b9ceab4b064e9b8631c2fb4da72b35b86387f             2339 Release
+ c3024c4420b8ba9ce38dcf1e73cf4c970ca3c3b0             9696 main/binary-all/Packages
+ 52977f883180ade1a916e9a4af47a7c97f2ab977             3404 main/binary-all/Packages.gz
+ 61978a6f4ee11cdba05909f84803361e1a279f55             2498 main/binary-amd64/Packages
+ 1a739b802d5aab5979c6280a17ea581d32efb930             1092 main/binary-amd64/Packages.gz
+SHA256:
+ 839c7b99292060430ea37d0a0a60562b33f7c452123e38051235961e18660846             2339 Release
+ 9b800443846c7c8e87fdfbfc359ec89c7fce0ed892f95782234193cad7da4abb             9696 main/binary-all/Packages
+ fea64fbfa06ddd611be5e05b981e84de8456ccb56f0b981d37b520c7c8e63af9             3404 main/binary-all/Packages.gz
+ ea808ab45e48077b002f1b39cd4a810be4336a49f3f224ae7021c0186440f76d             2498 main/binary-amd64/Packages
+ 267b3161fdf79bb781b78595b6f821c7d1773acb98cbdb4c9b80c3f3934e016d             1092 main/binary-amd64/Packages.gz
+SHA512:
+ cbf6d776e0d7f28b4113deb2f1bc68d3e9d82ffd8a58065ebe8f8a6ed868961b9978217d1a38c9051c7a6d11e17afddaab29796d40724e6d63ef05c603177726             2339 Release
+ 9f9ba9196905326d7276dd86f52eb30e6a6b076e44644a314c0087ee641a43a63f1c995535940cf9305adec109f005270f1d16a1de3e499b54f51ce3bfebbd5d             9696 main/binary-all/Packages
+ c7675da64746d22d65383f4aa9e2c353a222dc0cfbd894a37cbefea012411dbe504dec1eb054d80a9881c02f018ec6bb3b69e3424b8819304c185f8724dfc5c5             3404 main/binary-all/Packages.gz
+ 5e363b7cd00863d143b16cc9dc9f902109e7d1d470d21ac0382653048401a7d097969d358c819c3bbe217c30f89153b123f71c4b32177d2d0d71dc001d61cf54             2498 main/binary-amd64/Packages
+ 51d77e19f402ac0dbc686418952ee75bac8958a4419c2ab606955c5ba2bd37cbbd85b76bde2450e413c2d1bc073d104601eb602d793a42ed3bec7c23b4eac3df             1092 main/binary-amd64/Packages.gz
