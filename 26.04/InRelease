@@ -1,0 +1,40 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: all amd64
+Codename: 26.04
+Components: main
+Date: Fri, 25 Dec 2026 18:52:44 +0000
+Label: Softvisio repository
+Suite: 26.04
+MD5Sum:
+ 8d261aceae08c7b632187f7356631f58             2339 Release
+ 748c38a0e7a41d0939a5f00027093fa4             9696 main/binary-all/Packages
+ 880cbaa119c468a4228e348bf619899e             3404 main/binary-all/Packages.gz
+ 4146c23730ba7b00bde832f2d9332d4e             2498 main/binary-amd64/Packages
+ 538f244553ad30502a7fee6ac40eac54             1090 main/binary-amd64/Packages.gz
+SHA1:
+ a02414c6c7c51758da26bf40694329ad2a7cbbc7             2339 Release
+ b497962e7dd03f05cbd01914b34b26970b6e7cf1             9696 main/binary-all/Packages
+ 7af9e94b7f87605e48a225e6ca59ed08f8eb3f80             3404 main/binary-all/Packages.gz
+ 70f302afccb958cf5189091a54c04cd2d4dcca7e             2498 main/binary-amd64/Packages
+ 1c17f3f99a7faf4ecb38c80562490f46b3195859             1090 main/binary-amd64/Packages.gz
+SHA256:
+ 26810e04901f3795ad01860a32b280c3a595e15f41f752423f7cc6740856d376             2339 Release
+ 1e26c99c5472699eceeeced55e0b238220e7aa559aa529e3183e7777c6afafb1             9696 main/binary-all/Packages
+ cb9cea92cb922752d4b724bb8ea75fda27c0293b40f4ad35b41df03e08120a55             3404 main/binary-all/Packages.gz
+ 1c2abb4e04bae19950c8d841e5b2ddef928e42ad1fc1437171d8c2ba77df4532             2498 main/binary-amd64/Packages
+ c731ad2b4a673d29a526999c40fa436047fbd064684ecd1b4794f0b770d7ce7f             1090 main/binary-amd64/Packages.gz
+SHA512:
+ cd6cc060f60f4bd6fe795de7128c5a7d0a573f9eab26ccdce70a80a8dcf0cba5999bfe148f67963a06ec07731878a6880c4e16129e88f3c9a6d9febc7e3e387d             2339 Release
+ 7951d57970ba97b60e656f096db492b3e0a7a8a3ab0e9fcceef406d12630b07946fec5922a0203ff7a49554b8ce5a6f95b8aa2548bbc2535b56bbc04ffc40644             9696 main/binary-all/Packages
+ cfcd92906e3d0077f719efa680b2f0dfac0fee13254ab7302396edd2edba13e56b38590cce4de22229886927b56fb72fd9155bfd5dd5a5e1fcf61dfade5906da             3404 main/binary-all/Packages.gz
+ cd81d73bfb0800fcfa1dabe49f27f389fbd30ff5ec040390bcffe1a0d5867cf56f6d9b2cc0cbb9feed1a0cf39359546c9117c50f20e56d8f8ea518fad3526ed9             2498 main/binary-amd64/Packages
+ 59b8732318a9c0d224826a6e9545d2722192e42512aaf1f915e56f75efa6cf226901cac26ec7b94c4b456c0a22e6e662b8ddc521ca1d3556708482a089941e8f             1090 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iIgEARYKADAWIQQ0CbtrlYNXPsVDSecRJZ8cI8v2lAUCay67fBIcZGViQHNvZnR2
+aXNpby5uZXQACgkQESWfHCPL9pQwUgD/QFAvJ4u7tbmmfy5hhcETv34qtB+blpjl
+jWEicE88khEA/3BcOMMfIxUlIo4yNw9H+/ll2uBB3mOV0qaoY3tCqQsO
+=xwqP
+-----END PGP SIGNATURE-----

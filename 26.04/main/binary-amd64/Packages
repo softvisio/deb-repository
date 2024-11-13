@@ -1,0 +1,68 @@
+Package: nginx-latest
+Architecture: amd64
+Version: 1.30.9
+Maintainer: deb@softvisio.net
+Installed-Size: 9636
+Depends: libpcre2-8-0, libmaxminddb0
+Recommends:
+Conflicts: nginx-next
+Replaces: nginx-next
+Filename: dists/26.04/main/binary-amd64/nginx-latest_1.30.9_amd64.deb
+Size: 4579190
+MD5sum: 15f63b24486067d4fc60d32e60747c99
+SHA1: 0027ee4b96af0470edf205dd95a8c77771c3dfd9
+SHA256: 0a36bc2db85d92e5cf1ea877bda1077f5bb0b4392e19fef201277514301f74ba
+SHA512: b636ab6e742493af13df6f3633d979458d0f1265081dff3b78b928421f19ba25fa70b3178264d5565c3d5a912f8ac3d7ad44fb96b11d499d25880a2acf6d9f09
+Description: A high performance web server and reverse proxy server
+
+Package: nginx-next
+Architecture: amd64
+Version: 1.31.10
+Maintainer: deb@softvisio.net
+Installed-Size: 10092
+Depends: libpcre2-8-0, libmaxminddb0
+Recommends:
+Conflicts: nginx-latest
+Replaces: nginx-latest
+Filename: dists/26.04/main/binary-amd64/nginx-next_1.31.10_amd64.deb
+Size: 4785626
+MD5sum: 0e40ede7055c6a641443980b0043bfeb
+SHA1: bd3cd3984c42bd56496cae56f6e2c144d661c7e8
+SHA256: 8c1341c25d8432e2a8c91dd863bcac26f9f1fdda2c823c05ba1b3eeeffb7d81e
+SHA512: fe0c4be7ac90ff8aec1a65a0b615cedf7d9538a0197b75ec4c642bdd2159dbb82804ebac81e2720788d3c580f6bf26407bce2e0e45019381b37d5249a0b32062
+Description: A high performance web server and reverse proxy server
+
+Package: postgresql-19-softvisio-admin
+Architecture: amd64
+Version: 1.8.1
+Maintainer: deb@softvisio.net
+Installed-Size: 68
+Depends:
+Recommends:
+Conflicts:
+Replaces:
+Filename: dists/26.04/main/binary-amd64/postgresql-19-softvisio-admin_1.8.1_amd64.deb
+Size: 2796
+MD5sum: f4190c501d1989c3b55356d8b3e47449
+SHA1: 3d5b88e68ca4bb1d493072135afdb4c6912c852c
+SHA256: 4109d1cebdef858dcdcc6a3e2d328a9bc5635c9793539a14571e835183c04ab1
+SHA512: 5b0bbe09c3a985f910afde71486dcffe1447f2e3887c5e3155dda31a0cf36439edb099a09eb50152320feeaa58afb00834ffcd5c0404061091ca0db35af1f80e
+Description: PostgreSQL admin extension
+
+Package: postgresql-19-softvisio
+Architecture: amd64
+Version: 2.0.4
+Maintainer: deb@softvisio.net
+Installed-Size: 100
+Depends:
+Recommends:
+Conflicts:
+Replaces:
+Filename: dists/26.04/main/binary-amd64/postgresql-19-softvisio_2.0.4_amd64.deb
+Size: 2472
+MD5sum: d3de755fe94b914a23d1dd5e87933a02
+SHA1: 72f08dca07a9a4163893f83c4903420ad259eb82
+SHA256: 60834c244dd60f8b4bb3631c615ac7e0185e9c2feeb13e009e0e0550f13b49b8
+SHA512: 987d4e2bb5aac3e78566475dc48f70cd84e7453c74a5e16db3e6ac2cd1545c021af675bfd819c8fb05b5e41590f90d0b620dfffac913fd9acad436898b066681
+Description: PostgreSQL types extension
+
