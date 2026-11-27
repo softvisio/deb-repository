@@ -35,8 +35,6 @@ function build() {
     # --with-http_xslt_module=dynamic \
     # --with-http_image_filter_module=dynamic \
     # --with-http_perl_module=dynamic \
-    # --with-mail=dynamic \
-    # --with-mail_ssl_module \
     # --with-http_dav_module \
     # --add-module=nginx-dynamic-upstream
 
