@@ -43,6 +43,7 @@ function build() {
     # XXX enable in nginx 1.32
     # --with-http_geoip_module \
     # --with-stream_geoip_module \
+    # --with-control-api \
     ./configure \
         --add-module=ngx_brotli \
         --sbin-path=/usr/local/sbin/nginx \
